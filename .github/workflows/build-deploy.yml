@@ -64,9 +64,9 @@ jobs:
 
       - parallel:
         - name: Build for Cloudflare
-          run: pnpm build-cf --outDir dist-cf
+          run: pnpm build-cf --outDir dist-cf --bypass-lock
         - name: Build for Github Pages
-          run: pnpm build-gh --outDir dist-gh
+          run: pnpm build-gh --outDir dist-gh --bypass-lock
 
       - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v4
