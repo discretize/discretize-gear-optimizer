@@ -61,7 +61,7 @@
     "@reduxjs/toolkit": "^2.16.0",
     "axios": "^1.21.1",
     "comlink": "^4.4.2",
-    "i18next": "^26.7.1",
+    "i18next": "^27.2.10",
     "js-yaml": "^5.5.0",
     "json-url": "^3.1.0",
     "material-ui-popup-state": "^5.3.7",
