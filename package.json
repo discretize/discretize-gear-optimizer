@@ -81,7 +81,7 @@
     "uint8array-extras": "^1.6.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.29.7",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.29.16",
     "@babel/plugin-transform-modules-commonjs": "^7.29.16",
     "@babel/preset-react": "^7.29.7",
